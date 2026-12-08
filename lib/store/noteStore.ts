@@ -1,6 +1,6 @@
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
-import type { CreateNoteData } from "@/lib/api/notes";
+import type { CreateNoteData } from "@/lib/api";
 
 interface NoteStore {
   draft: CreateNoteData;

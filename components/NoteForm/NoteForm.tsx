@@ -5,7 +5,7 @@ import { useRouter } from "next/navigation";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 
 import type { NoteTag } from "@/types/note";
-import { createNote, type CreateNoteData } from "@/lib/api/notes";
+import { createNote, type CreateNoteData } from "@/lib/api";
 import { useNoteStore } from "@/lib/store/noteStore";
 
 import css from "./NoteForm.module.css";
