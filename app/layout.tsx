@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     title: "NoteHub",
     description:
       "A simple and efficient application for managing personal notes.",
-    url: "https://notehub.com/",
+    url: "https://08-zustand-pi-inky.vercel.app/",
     siteName: "NoteHub",
     images: [
       {
